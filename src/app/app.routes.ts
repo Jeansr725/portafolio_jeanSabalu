@@ -1,3 +1,32 @@
 import { Routes } from '@angular/router';
+import { ProjectsComponent } from './pages/projects/projects.component';
+import { HomeComponent } from './pages/home/home.component';
+import { AboutComponent } from './pages/about/about.component';
+import { ContactComponent } from './pages/contact/contact.component';
+import { noFoundPageComponent } from './pages/no-found-page/no-found-page.component';
 
-export const routes: Routes = [];
+
+export const routes: Routes = [
+    
+  {
+    path: '',
+    component: HomeComponent
+  },
+  {
+    path: 'about',
+    component: AboutComponent
+  },
+  
+  {
+    path: 'projects',
+    component: ProjectsComponent
+  },
+  {
+    path: 'contact',
+    component: ContactComponent
+  },
+  {
+    path: '**',
+    component: noFoundPageComponent
+  }
+];
